@@ -22,7 +22,7 @@ declare namespace Preferences {
 declare namespace Arguments {
   /** Arguments passed to the `copy-link` command */
   export type CopyLink = {
-  /** Optional POSIX paths (space-separated) */
+  /** Optional POSIX paths (newline-separated) */
   "paths": string
 }
   /** Arguments passed to the `copy-folder-link` command */
